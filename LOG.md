@@ -7,3 +7,6 @@
 - A lone dash means "read from input" to a lot of commands, not a file name.
 - Spaces in file names break commands unless you use quotes or backslashes. Tab completion fixes it for you.
 - Pasting passwords can add hidden line breaks. Double click to copy just the word.
+- find searches through folders by size, type, etc. -size 1033c means 1033 bytes (c = bytes).
+- In man pages, [ ] means optional. Don't type the brackets.
+- Read output carefully. .file2 and -file2 are different files.
